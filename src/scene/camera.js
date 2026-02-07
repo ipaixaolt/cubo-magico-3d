@@ -1,0 +1,9 @@
+import * as THREE from 'three';
+
+export function createCamera() {
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.5, 1000);
+    camera.position.set(6, 6, 6);
+    camera.lookAt(0, 0, 0);
+    
+    return camera;
+}
